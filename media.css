@@ -1,0 +1,340 @@
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+/* TABLET AND SMALL LAPTOP */
+
+@media (max-width: 991.98px) {
+
+    /* NAVBAR */
+
+    .header {
+        display: none;
+    }
+
+    .main-navbar {
+        background-color: var(--spider-black);
+    }
+
+    /* Toggler */
+    .navbar-toggler {
+        border: 1px solid var(--deep-chrome-yellow);
+        flex-shrink: 0;
+    }
+
+    .navbar-toggler:focus {
+        box-shadow: none;
+    }
+
+    /* Yellow hamburger lines */
+    .navbar-toggler-icon {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23ffc107' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    }
+
+    /* Dropdown menu */
+    .main-navbar .navbar-collapse {
+        flex-basis: 100%;
+        background-color: var(--spider-black);
+        padding: 1rem 0;
+    }
+
+    .main-navbar .navbar-nav {
+        align-items: center;
+        margin-top: 0 !important;
+        margin-bottom: 1rem !important;
+    }
+
+    .main-navbar .nav-item {
+        width: 100%;
+        text-align: center;
+    }
+
+    .main-navbar .nav-link {
+        padding: 0.7rem;
+    }
+
+
+   
+    
+
+    /* HERO CAROUSEL */
+
+    .sliderimage-1,
+    .sliderimage-2,
+    .sliderimage-3 {
+        min-height: 700px;
+    }
+
+    .carousel-caption {
+        top: 11rem;
+    }
+
+    /* ABOUT US */
+
+    .aboutus img {
+        width: 100%;
+        margin-bottom: 2rem;
+    }
+
+    .aboutus .container {
+        padding-top: 3rem !important;
+        padding-bottom: 3rem !important;
+    }
+
+    /* MENU */
+
+    .menu-catogeries .nav {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    .list-group-item {
+        padding: 1rem;
+    }
+
+    .menu-card {
+        height: 100%;
+    }
+
+    /* SPECIALTY */
+
+    .our-specialty-card img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+    }
+
+    /* GALLERY */
+
+    .gallery .tab-pane img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+    }
+
+    /* TESTIMONIAL */
+
+    .testimonial-content {
+        padding: 1rem;
+    }
+
+    .carousel-indicators {
+        bottom: -35px;
+    }
+
+    /* RESERVATION */
+
+    .reservation {
+        background-attachment: scroll;
+    }
+
+    .reservation-card {
+        width: 85%;
+    }
+
+    /* CONTACT */
+
+    .map iframe {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .contact-form {
+        height: 100%;
+    }
+
+    /* FOOTER */
+
+    .footer .col-md-4 {
+        margin-bottom: 2rem;
+    }
+
+}
+
+/* MOBILE DEVICES */
+
+@media (max-width: 575.98px) {
+
+    /* NAVBAR */
+
+    .main-navbar .container {
+        padding: 0 1rem;
+    }
+
+    .main-navbar .navbar-brand h2 {
+        font-size: 1.7rem;
+    }
+
+    .main-navbar img {
+        width: 42px;
+    }
+
+    .cart-icon {
+        font-size: 1.1rem;
+        margin-left: 0.7rem;
+    }
+
+    /* HERO CAROUSEL */
+
+    .sliderimage-1,
+    .sliderimage-2,
+    .sliderimage-3 {
+        min-height: 620px;
+    }
+
+    .carousel-caption {
+        top: 9rem;
+        left: 10%;
+        right: 10%;
+    }
+
+    .carousel-caption h1 {
+        font-size: 1.8rem;
+        line-height: 1.4;
+    }
+
+    .carousel-caption h2 {
+        font-size: 1.6rem;
+    }
+
+    .carousel-caption p {
+        font-size: 0.9rem;
+    }
+
+    .carousel-caption .logo {
+        width: 45px;
+    }
+
+    .carousel-control-prev,
+    .carousel-control-next {
+        width: 30px;
+        height: 30px;
+    }
+
+    /* ABOUT US */
+
+    .aboutus {
+        padding: 0;
+    }
+
+    .aboutus .container {
+        padding: 2rem 1rem !important;
+    }
+
+    .aboutus p {
+        font-size: 0.9rem;
+    }
+
+    /* MENU */
+
+    .menu,
+    .gallery,
+    .contactus {
+        padding: 0;
+    }
+
+    .menu-catogeries {
+        width: 100%;
+    }
+
+    .menu-catogeries .nav {
+        gap: 0.2rem;
+    }
+
+    .list-group-item {
+        padding: 0.6rem 0.7rem;
+        font-size: 0.8rem;
+    }
+
+    .menu-card .d-flex {
+        align-items: flex-start;
+    }
+
+    .menu-card img {
+        width: 60px;
+        height: 60px;
+        object-fit: cover;
+    }
+
+    .menu-card h4 {
+        font-size: 0.95rem;
+    }
+
+    .menu-card p {
+        font-size: 0.8rem;
+        line-height: 1.3rem;
+    }
+
+    /* SPECIALTY */
+
+    .our-specialty-card img {
+        height: 250px;
+    }
+
+    .our-specialty-card h4 {
+        font-size: 1rem;
+    }
+
+    /* GALLERY */
+
+    .gallery .tab-pane img {
+        height: 250px;
+    }
+
+    /* TESTIMONIAL */
+
+    .testimonial-content {
+        margin-top: 2rem !important;
+        margin-bottom: 2rem !important;
+    }
+
+    .testimonial-content p {
+        font-size: 0.85rem;
+        line-height: 1.4rem;
+    }
+
+    .customer img {
+        width: 80px;
+        height: 80px;
+    }
+
+    /* RESERVATION */
+
+    .reservation-card {
+        width: 100%;
+    }
+
+    .reservation-card .card-body {
+        padding: 2rem 1rem !important;
+    }
+
+    .reservation-form .col-md-6 {
+        width: 100%;
+    }
+
+    /* CONTACT */
+
+    .contact-form .card-body {
+        padding: 2rem 1rem !important;
+    }
+
+    .contact-form p {
+        font-size: 0.9rem;
+    }
+
+    .map iframe {
+        height: 300px;
+    }
+
+    /* FOOTER */
+
+    .footer .container {
+        padding: 2rem 1rem !important;
+    }
+
+    .footer .col-md-4 {
+        margin-bottom: 2rem;
+    }
+
+}
