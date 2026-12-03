@@ -53,6 +53,19 @@ eateryfolder/
 ├── gallery/
 └── images/
 
+ 🖼️ Images Setup
+
+The `images` and `gallery` folders are not included in this repository to keep the project lightweight.
+
+To display all website images correctly:
+
+1. Create an `images` folder in the project root.
+2. Create a `gallery` folder in the project root.
+3. Download the required images separately.
+4. Place each image in its corresponding folder using the exact filenames referenced in the source code.
+
+**Note:** Make sure the image filenames and folder paths match the code. Otherwise, some images may not display correctly.
+
 
 ⚙️ Installation and Setup
 
